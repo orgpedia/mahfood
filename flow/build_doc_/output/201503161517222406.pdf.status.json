@@ -8,15 +8,21 @@
     "sha1": "7L6KVJFDCPA76OASIIRPPRDBKDPQLV2Y"
   },
   "state": {
-    "last_revision": 36,
+    "last_revision": 39,
     "edits_file": "201503161517222406.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
+    "steps": {
+      "page_ocr": {
+        "status": "waiting",
+        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfood/flow/build_doc_/batches/not_sent.jsonl)",
+        "at": "2026-12-14T18:45:07.648963+00:00"
+      }
+    },
     "steps_seen": {
       "import": "1758e39359d91a168f6a803d9e12a5a3b81aee0c3c22e29f20c367c7abaf7cc1 1758e39359d91a168f6a803d9e12a5a3b81aee0c3c22e29f20c367c7abaf7cc1 1",
       "text": "a6852af8917b9b9d 23cd93c0f2a5ccad 1",
-      "text_kind": "655ef8cd229e5bfb a79de2b64e35f600 1",
-      "page_ocr": "- - 0",
+      "text_kind": "9a64b1e4c9466c88 eb5c40eaf9d42272 1",
+      "page_ocr": "- - 1",
       "ocr_doubt": "840d0f200145a15a ea61b469f6fff016 1",
       "budget_ocr": "0541013dc2106d68 76fdc7990ce2e353 1",
       "gcv_page": "- - 0",
@@ -33,14 +39,14 @@
       "role_check": "73edc3195ac72037 e1eb3195603298f5 1",
       "block_check": "e6df703f2e0fce10 b91a1fdd6b416c5c 1",
       "values": "340c8724cbf624bc 15bb1c23636011cf 1",
-      "issues_report": "f363d132a81c1cdf - 1",
-      "repeats_report": "b91455cf470d876c - 1",
-      "tables_report": "f5b28119a100a373 - 1"
+      "issues_report": "35ed4a6b671872cf - 1",
+      "repeats_report": "70cc4d8b8cfdea3e - 1",
+      "tables_report": "8bcc49680dbd0128 - 1"
     }
   },
-  "status": "done",
+  "status": "waiting",
   "issues": {
-    "total": 20,
+    "total": 9,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
@@ -57,20 +63,15 @@
         "count": 4,
         "step": "block_check"
       },
-      "core:table_total": {
-        "severity": "warning",
-        "count": 1,
-        "step": "table_check"
-      },
       "core:text_broken_reph": {
         "severity": "warning",
-        "count": 6,
+        "count": 1,
         "step": "text"
       },
-      "core:text_suspect": {
-        "severity": "warning",
-        "count": 6,
-        "step": "text_check"
+      "core:text_left": {
+        "severity": "info",
+        "count": 1,
+        "step": "text"
       }
     }
   },
@@ -163,13 +164,17 @@
   },
   "output": {
     "path": "../../export/build_doc_/201503161517222406.pdf.govdoc.json.zst",
-    "sha256": "8fd683f120c9b7afff8aa54dcc6f4f561e4af1f7d535fc50175d9c97407603fc",
-    "sha1": "Q2E7PGDQJXPLA5CVDFZAY5DQ3TH6OR65",
-    "size": 54962,
-    "revision": 36
+    "sha256": "7de12553c2412a7eaedaef9f97d8fd5e16af88236c14a7a610ed3cd95b9dc60b",
+    "sha1": "KSWMFZXHWO3UD7GSYZ6EVBMRBUX3PHFK",
+    "size": 47844,
+    "revision": 39
   },
   "pages": 6,
-  "image_pages": 0,
+  "image_pages": 1,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "8fb4a70e12a2024e"
+  "unread_pages": 1,
+  "problem": {
+    "step": "page_ocr",
+    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfood/flow/build_doc_/batches/not_sent.jsonl)"
+  }
 }
