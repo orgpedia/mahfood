@@ -3,7 +3,7 @@
 <!-- issues -->
 ## Issues
 
-Over 2,202 files (written by `docflow export`).
+Over 2,203 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
@@ -18,7 +18,7 @@ Over 2,202 files (written by `docflow export`).
 | ink | `core:page_unread` | warning | 2 | 0.1% | 3 |
 | table_check | `core:cell_spill` | warning | 74 | 3.4% | 1,782 |
 | table_check | `core:table_column_empty` | info | 130 | 5.9% | 898 |
-| table_check | `core:table_rows_missing` | warning | 109 | 5.0% | 405 |
+| table_check | `core:table_rows_missing` | warning | 109 | 4.9% | 405 |
 | table_check | `core:table_total` | warning | 127 | 5.8% | 274 |
 | role_check | `core:section_inferred` | info | 306 | 13.9% | 505 |
 | role_check | `core:role_missing` | warning | 279 | 12.7% | 500 |
